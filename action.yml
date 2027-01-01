@@ -125,7 +125,7 @@ runs:
         secrets: ${{ inputs.mounted-secrets }}
 
     - name: 🔔 Publish deployment worknote
-      uses: agrc/service-now-worknote-action@v1
+      uses: agrc/service-now-worknote-action@v2
       if: ${{ inputs.service-now-system-id }}
       with:
         repo-token: ${{ inputs.repo-token }}
